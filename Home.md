@@ -1,3 +1,6 @@
+#General information
+* This plugin creates CityGML file of a building/bridge/tunnel from an appropriately categorized SkechUp model.
+  
 #Main features
 
 * This plugin serves for exporting only
